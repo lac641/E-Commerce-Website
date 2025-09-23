@@ -8,7 +8,7 @@ const Footer = () => {
 <div>
     <img src={assets.NorahLogo} className='mb-5 w-32' alt="" />
     <p className='w-full md:w-2/3 text-gray-600'>
-        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Laborum odio blanditiis, ipsa porro earum quaerat corporis vitae officia sapiente harum doloribus nulla in, dolorum ratione voluptatem est unde amet a!
+       Norah-Inspired is a fashion brand committed to creating stylish, high-quality clothing that combines elegance, comfort, and versatility. Each piece is thoughtfully designed to empower you, making every outfit a statement of confidence and personal style. We take pride in attention to detail, quality fabrics, and exceptional customer care, ensuring you always feel your best.
     </p>
 </div>
 <div>
