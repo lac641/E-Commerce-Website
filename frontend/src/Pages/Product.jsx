@@ -98,8 +98,14 @@ Description
 </div>
 
 <div className='flex flex-col gap-5 border px-6 py-6 text-sm text-gray-500'>
-<p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Provident eos soluta beatae, quibusdam aut veniam autem aspernatur vel repellendus sunt excepturi minima voluptatibus incidunt commodi facere exercitationem ipsam, quasi sequi.</p>
-<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sapiente sint quas maiores, ipsa voluptatibus quaerat illo ex aperiam, nesciunt est, perspiciatis unde eligendi molestias et architecto deleniti dolore accusantium iure?</p>
+<p> Designed with both comfort and elegance in mind, this piece combines
+      premium quality fabric with a modern fit that feels great all day long.
+      Whether you’re heading to work, going out casually, or dressing up for a
+      special occasion, it gives you the perfect balance of style and ease.</p>
+<p>The breathable material ensures lasting comfort, while its versatile
+      design makes it easy to pair with different outfits. From everyday
+      essentials to standout looks, this product is made to elevate your
+      wardrobe and keep you looking sharp wherever you go.</p>
 </div>
     </div>
 
