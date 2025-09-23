@@ -139,11 +139,11 @@ applyFilter();
 </p>
 
 <p className='flex gap-2'>
-  <input className='w-3' type="checkbox" value={'bottomwear'} onChange={toggleSubCategory}/> bottomwear
+  <input className='w-3' type="checkbox" value={'Bottomwear'} onChange={toggleSubCategory}/> Bottomwear
 </p>
 
 <p className='flex gap-2'>
-  <input className='w-3' type="checkbox" value={'winterwear'} onChange={toggleSubCategory}/> winterwear
+  <input className='w-3' type="checkbox" value={'Winterwear'} onChange={toggleSubCategory}/> Winterwear
 </p>
 
 
