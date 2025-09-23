@@ -1,6 +1,6 @@
 import React, { useContext, useState, useEffect } from "react";
 import { ShopContext } from "../context/ShopContext";
-import Title from "../Components/title";
+import Title from "../Components/Title";
 import axios from "axios";
 
 const Orders = () => {
