@@ -1,6 +1,6 @@
 /* eslint-disable no-case-declarations */
 import React, { useContext, useState } from 'react'
-import Title from '../Components/title'
+import Title from '../Components/Title'
 import CartTotal from '../Components/CartTotal'
 import { assets } from '../assets/assets'
 import { ShopContext } from '../context/ShopContext'

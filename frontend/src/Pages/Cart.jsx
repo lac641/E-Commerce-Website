@@ -1,7 +1,7 @@
 /* eslint-disable no-unused-vars */
 import React, { useContext, useEffect, useState } from 'react'
 import { ShopContext } from '../context/ShopContext'
-import Title from '../Components/title';
+import Title from '../Components/Title';
 import { assets } from '../assets/assets';
 import CartTotal from '../Components/CartTotal';
 
